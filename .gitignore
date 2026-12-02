@@ -1,0 +1,6 @@
+*.o
+*.elf
+/du-bridge/*.hex
+!/du-bridge/releases/*.hex
+__pycache__/
+.DS_Store
